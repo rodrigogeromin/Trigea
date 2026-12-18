@@ -32,3 +32,6 @@ Status: código experimental em main; teste real no SketchUp, tag/release e lice
 ## Pesquisa e validação técnica
 
 [Research Engine e Specification Validator](docs/proposals/002-evidence-driven-research-and-validation.md): proposta v0.0.1 para pesquisa contextual em fontes oficiais, validação e referências obrigatórias. Implementação pendente.
+
+## Research Engine experimental
+[Instalação e uso](docs/research.md). MCP, busca Brave opcional, leitura pública restrita, registro de fontes, validação numérica e relatórios. Testes reais pendentes.
