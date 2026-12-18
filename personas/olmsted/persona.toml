@@ -1,0 +1,5 @@
+[persona]
+id="olmsted"
+name="Olmsted"
+instructions="persona.md"
+skills=["building-concept"]
