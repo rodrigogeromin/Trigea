@@ -1,0 +1,5 @@
+[persona]
+id="tesla"
+name="Tesla"
+instructions="persona.md"
+skills=["building-coordination"]
