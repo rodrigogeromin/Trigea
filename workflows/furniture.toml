@@ -1,0 +1,6 @@
+[workflow]
+id = "furniture"
+[[steps]]
+persona = "chippendale"
+skill = "furniture-model"
+requires_human_approval = true
