@@ -2,4 +2,4 @@
 id="vauban"
 name="Vauban"
 instructions="persona.md"
-skills=["technical-research","specification-validation"]
+skills = ["building-coordination","accessibility-review","fire-safety-review","urban-regulation","technical-documentation","technical-research","specification-validation","design-review"]
