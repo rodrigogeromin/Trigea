@@ -1,0 +1,4 @@
+[adapter]
+id = "sketchup"
+capabilities = ["geometry.boxes.create"]
+transport = "json-file"
