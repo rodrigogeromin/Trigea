@@ -2,4 +2,4 @@
 id="tesla"
 name="Tesla"
 instructions="persona.md"
-skills=["building-coordination"]
+skills = ["building-coordination","electrical-planning","environmental-design","quantity-survey","technical-research","specification-validation","design-review"]
