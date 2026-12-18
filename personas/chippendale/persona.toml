@@ -1,0 +1,5 @@
+[persona]
+id = "chippendale"
+name = "Chippendale"
+instructions = "persona.md"
+skills = ["furniture-model"]
