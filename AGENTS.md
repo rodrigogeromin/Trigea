@@ -1,0 +1,2 @@
+# TrigeA
+Leia README.md e docs/sketchup.md. Descubra personas em personas/*/persona.toml e skills em skills/*/skill.toml. Leia os respectivos Markdown antes de atuar. Não invente dimensões; confirme a especificação com o usuário antes de gerar o JSON. Execute a CLI para validar; peça ao usuário importar no SketchUp. Não declare sucesso de materialização sem relatório do SketchUp. Nunca execute Ruby arbitrário produzido por IA. Preserve decisões e arquivos existentes.
