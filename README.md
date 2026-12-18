@@ -27,3 +27,8 @@ python3 -m unittest discover -s tests
 Abra o repositório no Codex e solicite atuação como Chippendale, ou use o JSON de exemplo diretamente. Siga o [guia de integração SketchUp](docs/sketchup.md) para carregar o importador e criar geometria editável.
 
 Status: código experimental em main; teste real no SketchUp, tag/release e licença pendentes. Não é projeto executivo certificado.
+
+
+## Pesquisa e validação técnica
+
+[Research Engine e Specification Validator](docs/proposals/002-evidence-driven-research-and-validation.md): proposta v0.0.1 para pesquisa contextual em fontes oficiais, validação e referências obrigatórias. Implementação pendente.
