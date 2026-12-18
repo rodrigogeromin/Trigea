@@ -1,16 +1,17 @@
 # Arquitetura conceitual
 
-Proposta inicial, sujeita a revisão.
+Proposta inicial revisada. Personas e skills são o núcleo da experiência.
 
-Constituição → especificações → agentes/workflows → artefatos → validação → aprovação humana.
+Personas → skills/workflows → contexto estruturado → execução/adaptadores → aplicações externas → artefatos → validação/aprovação → contexto atualizado.
 
-- Constituição: regras e restrições.
-- Especificações: contratos estruturados YAML/JSON e contexto Markdown.
-- Agentes: responsabilidades e contratos de entrada/saída.
-- Workflows: etapas iterativas e gates de aprovação.
+- Personas: identidade, especialidade, responsabilidades e colaboração.
+- Skills: capacidades reutilizáveis com contratos de entrada/saída.
+- Workflows: composição declarativa TOML, dependências e aprovações.
+- Contexto: briefing, requisitos, restrições, preferências, decisões e especificações; sem Constitution.
+- Execução e integração: resolução de capacidades, adaptadores, scripts, APIs e MCP opcional.
+- Artefatos: modelos editáveis, plantas, renders, memoriais, quantitativos e planos de fabricação.
 - Validação: schemas, verificações determinísticas e revisão independente.
-- Artefatos: plantas, modelos, renders, memoriais e quantitativos.
 
-Mudanças devem declarar escopo, elementos protegidos, dependências e artefatos afetados. A revisão produz evidências e divergências; o humano decide. Git registra versões e decisões.
+TOML conecta componentes; Markdown contém instruções; formatos estruturados e de domínio transportam dados. Mudanças declaram escopo e impacto; Git registra decisões. Artefatos têm proveniência e revisão de origem. A geometria verificável prevalece sobre representação generativa em questões dimensionais.
 
-Integrações candidatas: Blender, FreeCAD, IFC/IfcOpenShell, ComfyUI, SketchUp e adaptadores de agentes. Nenhuma selecionada definitivamente. Não há motor próprio previsto para o MVP.
+Integrações candidatas: FreeCAD, Blender, IFC/IfcOpenShell, ComfyUI, SketchUp. Nenhuma selecionada definitivamente. Ver [proposta de execução](proposals/001-execution-and-integration-layer.md).
