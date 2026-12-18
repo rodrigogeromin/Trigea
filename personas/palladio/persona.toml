@@ -2,4 +2,4 @@
 id="palladio"
 name="Palladio"
 instructions="persona.md"
-skills=["building-concept"]
+skills = ["building-concept","site-analysis","spatial-planning","architectural-composition","accessibility-review","environmental-design","fire-safety-review","urban-regulation","technical-documentation","technical-research","specification-validation","design-review"]
