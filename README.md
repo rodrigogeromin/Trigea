@@ -13,4 +13,17 @@ Inspirado principalmente no BMAD, com composição declarativa em TOML, instruç
 - [Princípios](docs/principles.md)
 - [Roadmap](docs/roadmap.md)
 
-Status: concepção e propostas. Licença e implementação ainda não definidas.
+## v0.0.1 — experimental
+
+Primeiro recorte: Chippendale, skill de mobiliário, workflow TOML e importador Ruby para SketchUp Desktop. Não há runtime de agentes próprio; AGENTS.md orienta agentes externos.
+
+```bash
+git clone https://github.com/rodrigogeromin/Trigea.git
+cd Trigea
+python3 trigea.py validate examples/desk.json
+python3 -m unittest discover -s tests
+```
+
+Abra o repositório no Codex e solicite atuação como Chippendale, ou use o JSON de exemplo diretamente. Siga o [guia de integração SketchUp](docs/sketchup.md) para carregar o importador e criar geometria editável.
+
+Status: código experimental em main; teste real no SketchUp, tag/release e licença pendentes. Não é projeto executivo certificado.
