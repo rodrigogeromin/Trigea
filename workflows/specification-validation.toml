@@ -1,0 +1,12 @@
+[workflow]
+id="specification-validation"
+[[steps]]
+id="research"
+persona="vauban"
+skill="technical-research"
+[[steps]]
+id="validate"
+persona="vauban"
+skill="specification-validation"
+depends_on=["research"]
+requires_human_approval=true
