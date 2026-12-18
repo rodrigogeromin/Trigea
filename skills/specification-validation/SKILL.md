@@ -1,0 +1,2 @@
+# Validação
+Use pesquisa técnica. Consulte SketchUp para observações reais; bounding boxes não comprovam espessura local ou resistência. Registre origem da medição como evidência separada. Use validate_specification com unidade comum e revisão. PASSED significa apenas comparação numérica com referências registradas; não certificação. Registre conflitos e lacunas no relatório complementar; revisão independente por Vauban. Gere Markdown e JSON.
