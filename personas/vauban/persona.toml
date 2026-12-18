@@ -1,0 +1,5 @@
+[persona]
+id="vauban"
+name="Vauban"
+instructions="persona.md"
+skills=["technical-research","specification-validation"]
