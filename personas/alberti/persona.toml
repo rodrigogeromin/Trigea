@@ -2,4 +2,4 @@
 id="alberti"
 name="Alberti"
 instructions="persona.md"
-skills=["building-concept"]
+skills = ["building-concept","interior-composition","spatial-planning","material-specification","environmental-design","accessibility-review","technical-research","specification-validation","design-review"]
