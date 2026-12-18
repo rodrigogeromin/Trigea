@@ -1,0 +1,5 @@
+[persona]
+id="vitruvius"
+name="Vitrúvio"
+instructions="persona.md"
+skills=["building-brief"]
