@@ -19,5 +19,13 @@ def generate_technical_report(revision:str)->dict:
 @mcp.tool()
 def get_research_registry()->dict:
     return r.registry()
+@mcp.tool()
+def search_technical_sources(query:str)->dict:
+    from research_provider import search
+    return search(query)
+@mcp.tool()
+def fetch_document(url:str)->dict:
+    from research_provider import fetch
+    return fetch(url)
 if __name__=="__main__":
     mcp.run(transport="stdio")
