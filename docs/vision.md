@@ -1,7 +1,7 @@
 # Visão
 
-TrigeA pretende transformar IA generativa em um sistema de desenvolvimento de projetos de arquitetura e interiores orientado por especificações. O estado aprovado deve persistir entre iterações e permitir rastreabilidade entre requisitos, decisões, modelos e entregáveis.
+TrigeA é um ambiente colaborativo de especialistas virtuais que transforma necessidades, discussões e conceitos em projetos técnicos de arquitetura e interiores. Personas especializadas utilizam skills reutilizáveis e workflows declarativos para produzir artefatos editáveis e verificáveis por aplicações externas.
 
-O primeiro domínio será design de interiores. A expansão para outras disciplinas é possibilidade futura, não requisito do MVP.
+O contexto aprovado persiste entre iterações e conecta requisitos, decisões, modelos e entregáveis. Especificações são contratos de trabalho, não o centro da experiência. Não há Constitution.
 
-Critérios de valor: preservar decisões, reduzir retrabalho, tornar alterações rastreáveis, separar precisão geométrica de exploração estética e manter aprovação humana.
+O primeiro domínio será design de interiores. Critérios de valor: materialização técnica, preservação de decisões, redução de retrabalho, rastreabilidade, precisão geométrica e aprovação humana.
