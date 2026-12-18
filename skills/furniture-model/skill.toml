@@ -1,0 +1,4 @@
+[skill]
+id = "furniture-model"
+instructions = "SKILL.md"
+capability = "geometry.boxes.create"
