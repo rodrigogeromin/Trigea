@@ -1,4 +1,4 @@
-# TrigeA
+# TrigeA — Multidisciplinary Architecture, Engineering & Design Framework
 
 Framework colaborativo de personas e skills de IA para arquitetura e design de interiores, capaz de materializar conceitos em artefatos técnicos por meio de aplicações externas.
 
@@ -35,3 +35,8 @@ Status: código experimental em main; teste real no SketchUp, tag/release e lice
 
 ## Research Engine experimental
 [Instalação e uso](docs/research.md). MCP, busca Brave opcional, leitura pública restrita, registro de fontes, validação numérica e relatórios. Testes reais pendentes.
+
+
+## Evolução multidisciplinar
+
+TrigeA — Multidisciplinary Architecture, Engineering & Design Framework. Arquitetura de edificações e interiores são domínios pares. O MVP v0.0.1 inclui piloto residencial conceitual e mobiliário, compartilhando pesquisa, evidências, validação e SketchUp. Consulte docs/proposals/003-multidisciplinary-architecture.md e docs/residential-building.md. Coordination Engine, IFC e ferramentas especializadas permanecem propostas; não há certificação ou projeto executivo automatizado.
