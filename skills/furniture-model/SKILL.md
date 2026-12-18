@@ -1,0 +1,2 @@
+# Modelar mobiliário
+Produza JSON conforme examples/desk.json: schema_version 1, unit mm, parts com id, origin e size (três números). Confirme dimensões e posição. Execute python3 trigea.py validate caminho.json. Importe via extensão SketchUp. Leia relatório e confira geometria. Não confunda modelo preliminar com projeto executivo.
