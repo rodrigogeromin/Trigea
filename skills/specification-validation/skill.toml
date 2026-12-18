@@ -1,0 +1,4 @@
+[skill]
+id="specification-validation"
+instructions="SKILL.md"
+capability="validation.numeric"
