@@ -2,4 +2,4 @@
 id = "chippendale"
 name = "Chippendale"
 instructions = "persona.md"
-skills = ["furniture-model"]
+skills = ["furniture-model","furniture-design","material-specification","construction-detailing","quantity-survey","cost-estimation","technical-research","specification-validation","design-review"]
