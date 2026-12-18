@@ -2,4 +2,4 @@
 id="cerda"
 name="Cerdà"
 instructions="persona.md"
-skills=["building-brief"]
+skills = ["building-brief","site-analysis","urban-regulation","spatial-planning","accessibility-review","technical-research","specification-validation","design-review"]
