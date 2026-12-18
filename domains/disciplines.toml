@@ -1,0 +1,6 @@
+[domains]
+architecture=["program","site","urban-regulation","building-design","accessibility","fire-safety"]
+engineering=["structure","electrical","hydraulic","construction","environmental-performance"]
+landscape=["landscape","urbanism"]
+interiors=["interior-design","furniture"]
+shared=["research","validation","coordination","cost","documentation","sustainability"]
