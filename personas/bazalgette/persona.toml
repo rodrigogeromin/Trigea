@@ -1,0 +1,5 @@
+[persona]
+id="bazalgette"
+name="Bazalgette"
+instructions="persona.md"
+skills=["building-coordination"]
